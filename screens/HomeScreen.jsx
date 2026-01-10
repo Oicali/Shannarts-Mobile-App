@@ -1,3 +1,4 @@
+// screens/HomeScreen.jsx
 import React, { useState } from 'react';
 import {
   View,
@@ -126,7 +127,11 @@ export default function HomeScreen({ navigation }) {
             </TouchableOpacity>
           </View>
 
-          <TouchableOpacity style={styles.loginButton} onPress={() => navigation.navigate('NextScreen')}>
+          {/* CHANGED: Navigate to ProductDetailsScreen on login */}
+          <TouchableOpacity 
+            style={styles.loginButton} 
+            onPress={() => navigation.navigate('ProductDetailsScreen')}
+          >
             <Text style={styles.loginButtonText}>Log In</Text>
           </TouchableOpacity>
 
@@ -169,7 +174,7 @@ const styles = StyleSheet.create({
     resizeMode: 'contain',
     marginVertical: 15,
     marginTop: -10,
-     marginBottom: 30,
+    marginBottom: 30,
   },
   headerText: {
     fontSize: 30,
