@@ -23,8 +23,8 @@ export default function ProductsScreen({ navigation }) {
       <Image source={require('../assets/back.png')} style={styles.backIcon} />
     </TouchableOpacity>
         <Text style={styles.headerTitle}>Product Details</Text>
-        <TouchableOpacity style={styles.cartButton}>
-          <Image source={require('../assets/cart.png')} style={styles.cartIcon} />
+        <TouchableOpacity style={styles.cartButton} onPress={() => navigation.navigate("Cart")}>
+          <Image source={require('../assets/cart.png')} style={styles.cartIcon}  />
           <View style={styles.cartBadge}>
             <Text style={styles.cartBadgeText}>1</Text>
           </View>
@@ -100,11 +100,11 @@ export default function ProductsScreen({ navigation }) {
         </View>
 
         <View style={styles.buttonRow}>
-          <TouchableOpacity style={styles.addToCartButton}>
+          <TouchableOpacity style={styles.addToCartButton} onPress={() => navigation.navigate("Cart")}> 
             <Image source={require('../assets/cart.png')} style={styles.buttonIcon} />
             <Text style={styles.addToCartText}>Add to Cart</Text>
           </TouchableOpacity>
-          <TouchableOpacity style={styles.buyNowButton}>
+          <TouchableOpacity style={styles.buyNowButton} onPress={() => navigation.navigate("Checkout")}>
             <Text style={styles.buyNowText}>Buy Now</Text>
           </TouchableOpacity>
         </View>
