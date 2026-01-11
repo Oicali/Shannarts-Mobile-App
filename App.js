@@ -8,6 +8,8 @@ import ProductDetailsScreen from "./screens/ProductDetailsScreen";
 import ProductsScreen from "./screens/ProductsScreen";
 import CartScreen from "./screens/CartScreen";
 import CheckoutScreen from "./screens/CheckoutScreen";
+import ProfileScreen from "./screens/ProfileScreen";
+import SplashScreen from "./screens/SplashScreen";
 
 const Stack = createNativeStackNavigator();
 
@@ -15,11 +17,12 @@ export default function App() {
   return (
     <NavigationContainer>
       <Stack.Navigator
-        initialRouteName="Home"
+        initialRouteName="Splash"
         screenOptions={{
           headerShown: false,
         }}
       >
+        <Stack.Screen name="Splash" component={SplashScreen} />
         <Stack.Screen name="Home" component={HomeScreen} />
         <Stack.Screen name="NextScreen" component={NextScreen} />
         <Stack.Screen
@@ -28,7 +31,9 @@ export default function App() {
         />
         <Stack.Screen name="ProductsScreen" component={ProductsScreen} />
         <Stack.Screen name="Cart" component={CartScreen} />
+        <Stack.Screen  name="Profile" component={ProfileScreen} />
         <Stack.Screen name="Checkout" component={CheckoutScreen} />
+         
       </Stack.Navigator>
     </NavigationContainer>
   );
