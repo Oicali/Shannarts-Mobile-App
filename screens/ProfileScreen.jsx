@@ -3,7 +3,7 @@ import { View, Text, Image, TouchableOpacity, StyleSheet, ScrollView } from 'rea
 
 export default function ProfileScreen({ navigation }) {
   return (
-    <View contentContainerStyle={styles.container}>
+    <ScrollView contentContainerStyle={styles.container}>
        <View style={styles.header}>
               <TouchableOpacity onPress={() => navigation.goBack()} style={styles.backButton}>
                             <Image source={require('../assets/back.png')} style={styles.backIcon} />
@@ -156,7 +156,7 @@ export default function ProfileScreen({ navigation }) {
                   <Text style={styles.navText}>ME</Text>
                 </TouchableOpacity>
               </View>
-    </View>
+    </ScrollView>
 
 
     
